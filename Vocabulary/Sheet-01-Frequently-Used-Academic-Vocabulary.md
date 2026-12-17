@@ -30,7 +30,6 @@
 | 023 | Equivalent | সমতুল্য; সমান মানের | ইকুইভ্যালেন্ট | One kilometre is equivalent to one thousand metres. | এক কিলোমিটার এক হাজার মিটারের সমতুল্য। |
 | 024 | Evaluate | মূল্যায়ন করা | ইভ্যালুয়েট | The researchers evaluated the effectiveness of the new treatment. | গবেষকেরা নতুন চিকিৎসাপদ্ধতির কার্যকারিতা মূল্যায়ন করেছিলেন। |
 | 025 | Factor | উপাদান; প্রভাবক; কারণ | ফ্যাক্টর | Temperature is an important factor affecting plant growth. | তাপমাত্রা উদ্ভিদের বৃদ্ধিকে প্রভাবিতকারী একটি গুরুত্বপূর্ণ উপাদান। |
-
 | 026 | Assess | মূল্যায়ন করা; নিরূপণ করা | অ্যাসেস | The researchers assessed the impact of air pollution on children's health. | গবেষকেরা শিশুদের স্বাস্থ্যের ওপর বায়ুদূষণের প্রভাব মূল্যায়ন করেছেন। |
 | 027 | Assume | ধরে নেওয়া; অনুমান করা | অ্যাসিউম | It is often assumed that economic growth improves living standards. | প্রায়ই ধরে নেওয়া হয় যে অর্থনৈতিক প্রবৃদ্ধি জীবনযাত্রার মান উন্নত করে। |
 | 028 | Available | উপলভ্য; পাওয়া যায় এমন | অ্যাভেইলেবল | Fresh water is not equally available in all regions. | সব অঞ্চলে সমানভাবে বিশুদ্ধ পানি পাওয়া যায় না। |
@@ -56,7 +55,6 @@
 | 048 | Maintain | বজায় রাখা; রক্ষণাবেক্ষণ করা | মেইনটেইন | Wetlands help maintain the balance of local ecosystems. | জলাভূমি স্থানীয় বাস্তুতন্ত্রের ভারসাম্য বজায় রাখতে সাহায্য করে। |
 | 049 | Obtain | পাওয়া; অর্জন করা; সংগ্রহ করা | অবটেইন | The team obtained permission to conduct research in the protected area. | সংরক্ষিত এলাকায় গবেষণা পরিচালনার জন্য দলটি অনুমতি পেয়েছিল। |
 | 050 | Occur | ঘটা; সংঘটিত হওয়া; দেখা দেওয়া | অকর | Severe storms occur more frequently in some tropical regions. | কিছু গ্রীষ্মমণ্ডলীয় অঞ্চলে তীব্র ঝড় আরও ঘন ঘন ঘটে। |
-
 | 051 | Approach | পদ্ধতি; এগিয়ে যাওয়া; কাছে আসা | অ্যাপ্রোচ | The researchers adopted a different approach to studying animal behaviour. | গবেষকেরা প্রাণীর আচরণ অধ্যয়নের জন্য একটি ভিন্ন পদ্ধতি গ্রহণ করেছিলেন। |
 | 052 | Benefit | উপকার; সুবিধা; উপকৃত হওয়া | বেনিফিট | Regular physical activity provides significant benefits for older adults. | নিয়মিত শারীরিক কার্যকলাপ বয়স্কদের জন্য উল্লেখযোগ্য উপকার বয়ে আনে। |
 | 053 | Concept | ধারণা; মূল ভাব | কনসেপ্ট | The concept of natural selection is central to evolutionary biology. | প্রাকৃতিক নির্বাচনের ধারণাটি বিবর্তনীয় জীববিজ্ঞানের একটি কেন্দ্রীয় বিষয়। |
