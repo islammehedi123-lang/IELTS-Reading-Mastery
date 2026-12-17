@@ -70,7 +70,6 @@
 | 063 | Uproot trees | pull trees out by their roots; remove trees completely | গাছ শিকড়সহ উপড়ে ফেলা | The Dutch **uprooted** nutmeg trees growing outside the guarded plantations. |
 | 064 | Compromise settlement | negotiated agreement; mutually accepted arrangement; settlement reached through negotiation | আলোচনার মাধ্যমে হওয়া সমঝোতা | The Treaty of Breda was a **compromise settlement** between the Dutch and British. |
 | 065 | Monopoly over trade | exclusive control of a trade; sole control of the market; trading dominance | কোনো পণ্যের বাণিজ্যে একচেটিয়া নিয়ন্ত্রণ | The Dutch gained a **monopoly over the nutmeg trade** for about a century. |
-
 | 066 | Not in use | unused; unoccupied; idle; parked | ব্যবহার না হওয়া; অব্যবহৃত | The passage states that a car spends most of its life **parked**, meaning it is **not in use**. |
 | 067 | Advantage | benefit; positive effect; gain; merit | সুবিধা; উপকারিতা | Driverless vehicles may offer several **advantages** to individual travellers. |
 | 068 | Free time for another purpose | make time available; allow time to be used for something else | অন্য কাজে সময় বের করে দেওয়া | Automation may **free the time** people spend driving for work, socialising or relaxing. |
@@ -86,7 +85,6 @@
 | 078 | Hurdle | obstacle; barrier; difficulty; challenge | বাধা; প্রতিবন্ধকতা; সমস্যা | Technical, legal and social **hurdles** must be overcome before driverless cars become common. |
 | 079 | Liability | legal responsibility; accountability; responsibility for damage | আইনগত দায়; ক্ষতির দায়িত্ব | New regulations must clarify **liability** when no human driver controls the vehicle. |
 | 080 | Flexible in response to change | adaptable; able to adjust; responsive to changing conditions | পরিবর্তনের সঙ্গে খাপ খাইয়ে নিতে সক্ষম | Vehicle manufacturers will need to remain **flexible** as transport technology changes. |
-
 | 081 | Desire to discover | urge to explore; curiosity; wish to find out | আবিষ্কারের আকাঙ্ক্ষা; জানার কৌতূহল | The passage suggests that the **desire to discover** is a basic part of human nature. |
 | 082 | Share knowledge | communicate findings; pass on information; report discoveries | জ্ঞান ভাগ করে নেওয়া; তথ্য অন্যদের জানানো | Early humans explored new areas and then **shared their knowledge** with others. |
 | 083 | Investigate the unknown | explore unfamiliar places; examine what is not known; look into the unexplored | অজানা বিষয় অনুসন্ধান করা | Our ancestors sent scouts to **investigate the unknown**. |
