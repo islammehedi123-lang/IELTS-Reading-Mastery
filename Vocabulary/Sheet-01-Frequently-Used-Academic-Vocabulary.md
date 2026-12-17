@@ -57,6 +57,32 @@
 | 049 | Obtain | পাওয়া; অর্জন করা; সংগ্রহ করা | অবটেইন | The team obtained permission to conduct research in the protected area. | সংরক্ষিত এলাকায় গবেষণা পরিচালনার জন্য দলটি অনুমতি পেয়েছিল। |
 | 050 | Occur | ঘটা; সংঘটিত হওয়া; দেখা দেওয়া | অকর | Severe storms occur more frequently in some tropical regions. | কিছু গ্রীষ্মমণ্ডলীয় অঞ্চলে তীব্র ঝড় আরও ঘন ঘন ঘটে। |
 
+| 051 | Approach | পদ্ধতি; এগিয়ে যাওয়া; কাছে আসা | অ্যাপ্রোচ | The researchers adopted a different approach to studying animal behaviour. | গবেষকেরা প্রাণীর আচরণ অধ্যয়নের জন্য একটি ভিন্ন পদ্ধতি গ্রহণ করেছিলেন। |
+| 052 | Benefit | উপকার; সুবিধা; উপকৃত হওয়া | বেনিফিট | Regular physical activity provides significant benefits for older adults. | নিয়মিত শারীরিক কার্যকলাপ বয়স্কদের জন্য উল্লেখযোগ্য উপকার বয়ে আনে। |
+| 053 | Concept | ধারণা; মূল ভাব | কনসেপ্ট | The concept of natural selection is central to evolutionary biology. | প্রাকৃতিক নির্বাচনের ধারণাটি বিবর্তনীয় জীববিজ্ঞানের একটি কেন্দ্রীয় বিষয়। |
+| 054 | Consist | গঠিত হওয়া; নিয়ে গঠিত হওয়া | কনসিস্ট | The research team consists of specialists from several disciplines. | গবেষক দলটি বিভিন্ন শাখার বিশেষজ্ঞদের নিয়ে গঠিত। |
+| 055 | Constant | ধ্রুব; অপরিবর্তিত; অবিরাম | কনস্ট্যান্ট | The experiment was conducted under constant temperature conditions. | পরীক্ষাটি অপরিবর্তিত তাপমাত্রার পরিবেশে পরিচালিত হয়েছিল। |
+| 056 | Context | প্রেক্ষাপট; প্রসঙ্গ | কনটেক্সট | A word's meaning can change depending on the context in which it is used. | কোনো শব্দ যে প্রেক্ষাপটে ব্যবহৃত হয়, তার ওপর নির্ভর করে শব্দটির অর্থ বদলাতে পারে। |
+| 057 | Contrast | পার্থক্য; বৈপরীত্য; তুলনায় ভিন্ন হওয়া | কনট্রাস্ট | The study highlights the contrast between rural and urban lifestyles. | গবেষণাটি গ্রামীণ ও শহুরে জীবনযাত্রার মধ্যকার পার্থক্য তুলে ধরে। |
+| 058 | Convert | রূপান্তর করা; পরিবর্তন করা | কনভার্ট | Certain bacteria convert nitrogen into forms that plants can absorb. | কিছু ব্যাকটেরিয়া নাইট্রোজেনকে এমন রূপে রূপান্তর করে যা উদ্ভিদ শোষণ করতে পারে। |
+| 059 | Create | সৃষ্টি করা; তৈরি করা | ক্রিয়েট | The construction of the dam created a large artificial lake. | বাঁধ নির্মাণের ফলে একটি বড় কৃত্রিম হ্রদের সৃষ্টি হয়েছে। |
+| 060 | Data | উপাত্ত; তথ্য | ডেটা | The data were collected from more than five hundred households. | পাঁচ শতাধিক পরিবার থেকে উপাত্ত সংগ্রহ করা হয়েছিল। |
+| 061 | Define | সংজ্ঞায়িত করা; নির্ধারণ করা | ডিফাইন | The report defines sustainable development as a balance between economic and environmental needs. | প্রতিবেদনটি টেকসই উন্নয়নকে অর্থনৈতিক ও পরিবেশগত চাহিদার মধ্যে ভারসাম্য হিসেবে সংজ্ঞায়িত করেছে। |
+| 062 | Detect | শনাক্ত করা; обнаруж করা | ডিটেক্ট | Modern instruments can detect very small changes in atmospheric gases. | আধুনিক যন্ত্রপাতি বায়ুমণ্ডলের গ্যাসে খুব সামান্য পরিবর্তনও শনাক্ত করতে পারে। |
+| 063 | Diverse | বৈচিত্র্যময়; বিভিন্ন ধরনের | ডাইভার্স | The region supports a diverse range of plant and animal species. | অঞ্চলটিতে বিভিন্ন ধরনের উদ্ভিদ ও প্রাণীর প্রজাতি টিকে থাকতে পারে। |
+| 064 | Domestic | গৃহস্থালি-সংক্রান্ত; দেশের অভ্যন্তরীণ | ডোমেস্টিক | Domestic energy consumption increased during the winter months. | শীতের মাসগুলোতে গৃহস্থালি পর্যায়ে জ্বালানির ব্যবহার বেড়েছিল। |
+| 065 | Environment | পরিবেশ; পারিপার্শ্বিক অবস্থা | এনভায়রনমেন্ট | Changes in the environment can affect the survival of local species. | পরিবেশের পরিবর্তন স্থানীয় প্রজাতিগুলোর টিকে থাকাকে প্রভাবিত করতে পারে। |
+| 066 | Establishment | প্রতিষ্ঠা; সংস্থা; স্থাপন | এস্টাবলিশমেন্ট | The establishment of the national park helped protect the region's wildlife. | জাতীয় উদ্যান প্রতিষ্ঠার ফলে ওই অঞ্চলের বন্যপ্রাণী রক্ষা করতে সাহায্য হয়েছে। |
+| 067 | Feature | বৈশিষ্ট্য; বিশেষ দিক | ফিচার | One important feature of the species is its ability to survive in dry conditions. | প্রজাতিটির একটি গুরুত্বপূর্ণ বৈশিষ্ট্য হলো শুষ্ক পরিবেশে টিকে থাকার ক্ষমতা। |
+| 068 | Function | কাজ; কার্য; কার্য সম্পাদন করা | ফাংশন | The roots function as an anchor, holding the plant firmly in the soil. | শিকড় নোঙরের মতো কাজ করে এবং উদ্ভিদকে মাটিতে দৃঢ়ভাবে ধরে রাখে। |
+| 069 | Identify | শনাক্ত করা; চিহ্নিত করা | আইডেন্টিফাই | Scientists have identified several factors responsible for the decline. | বিজ্ঞানীরা এই হ্রাসের জন্য দায়ী বেশ কয়েকটি কারণ শনাক্ত করেছেন। |
+| 070 | Impact | প্রভাব; প্রভাব ফেলা | ইমপ্যাক্ট | The report examines the impact of tourism on coastal communities. | প্রতিবেদনটি উপকূলীয় জনগোষ্ঠীর ওপর পর্যটনের প্রভাব পরীক্ষা করে। |
+| 071 | Imply | পরোক্ষভাবে বোঝানো; ইঙ্গিত করা | ইমপ্লাই | The findings imply that access to education may influence employment opportunities. | ফলাফলগুলো ইঙ্গিত করে যে শিক্ষার সুযোগ কর্মসংস্থানের সুযোগকে প্রভাবিত করতে পারে। |
+| 072 | Increase | বৃদ্ধি; বৃদ্ধি পাওয়া বা করা | ইনক্রিস | The number of urban residents has increased significantly over recent decades. | সাম্প্রতিক কয়েক দশকে শহুরে বাসিন্দার সংখ্যা উল্লেখযোগ্যভাবে বেড়েছে। |
+| 073 | Method | পদ্ধতি; কৌশল | মেথড | The researchers used a reliable method to measure soil quality. | গবেষকেরা মাটির গুণমান পরিমাপের জন্য একটি নির্ভরযোগ্য পদ্ধতি ব্যবহার করেছিলেন। |
+| 074 | Occasional | মাঝে মাঝে ঘটে এমন; অনিয়মিত | অকেইশনাল | The area experiences occasional periods of heavy rainfall. | ওই অঞ্চলে মাঝে মাঝে ভারী বৃষ্টিপাতের সময় দেখা যায়। |
+| 075 | Participate | অংশগ্রহণ করা | পার্টিসিপেট | More than two hundred volunteers participated in the survey. | দুই শতাধিক স্বেচ্ছাসেবক জরিপে অংশগ্রহণ করেছিলেন। |
+
 ---
 
 ### How to study this sheet
@@ -66,5 +92,5 @@
 4. Revisit the words in a new passage to practise recognising them in context.
 
 
-**Progress:** Sheet 01 — 001–050 complete  
-**Next:** 051–075. Continue without repeating words already included in this sheet.
+**Progress:** Sheet 01 — 001–075 complete  
+**Next:** 076–100. Continue without repeating words already included in this sheet.
