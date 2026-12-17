@@ -100,6 +100,51 @@
 | 093 | Common factor | shared feature; element in common; similarity | সাধারণ বৈশিষ্ট্য; মিল | A **common factor** among the explorers was their clear objective and wish to record findings. |
 | 094 | Set an objective | establish a clear aim; have a definite goal; determine a purpose | লক্ষ্য নির্ধারণ করা | The explorers had **a definite objective** from the beginning of their journeys. |
 | 095 | A fresh interpretation | a new perspective; a different understanding; a novel way of viewing something | নতুন ব্যাখ্যা; নতুন দৃষ্টিভঙ্গি | A **fresh interpretation** of a familiar route can give readers new insights. |
+| 096 | Sustainable | environmentally friendly; able to be maintained; causing little environmental harm | টেকসই; পরিবেশের ক্ষতি কমায় এমন | Cities need **sustainable** transport systems that reduce pollution. |
+| 097 | Account for | make up; constitute; represent; be responsible for | মোটের অংশ হওয়া; কারণ হওয়া | Transport **accounts for** a large proportion of energy consumption. |
+| 098 | Essential for | necessary for; vital to; crucial to; indispensable for | জন্য অপরিহার্য; অত্যন্ত প্রয়োজনীয় | Reducing energy use is **essential for** limiting environmental damage. |
+| 099 | Be tasked with | be responsible for; be given the job of; be assigned to | কোনো কাজের দায়িত্ব দেওয়া হওয়া | Urban engineers are **tasked with** improving city transport. |
+| 100 | Solely | only; exclusively; entirely; purely | শুধুমাত্র; একমাত্র | The designers focused **solely** on speed and efficiency. |
+| 101 | Drawback | disadvantage; downside; negative aspect; limitation | অসুবিধা; নেতিবাচক দিক | One **drawback** of computer models is that they can simplify reality. |
+| 102 | Take into account | consider; allow for; bear in mind; factor in | বিবেচনায় নেওয়া; হিসাবের মধ্যে ধরা | The planners failed to **take into account** the local climate. |
+| 103 | Put off | discourage; deter; make someone unwilling to do something | অনুৎসাহিত করা; বিরত রাখা | An unpleasant car park may **put people off** leaving their vehicles. |
+| 104 | Counter-intuitive | unexpected; contrary to what seems logical; against intuition | স্বাভাবিক ধারণার বিপরীত; অপ্রত্যাশিত | Some designs that look sensible on a screen are **counter-intuitive** in real life. |
+| 105 | Staggered access points | alternating entry points; offset crossing points; separated access points | পরপর সরলরেখায় নয়, একটু সরিয়ে রাখা প্রবেশপথ | The road barriers use **staggered access points** to divide the crossing. |
+| 106 | Have an impact on | affect; influence; make a difference to; shape | প্রভাব ফেলা | The design of transport systems can **have an impact on** people's health. |
+| 107 | Instant feedback | immediate response; prompt evaluation; rapid information about results | তাৎক্ষণিক প্রতিক্রিয়া | Dancers receive **instant feedback** from the way a movement feels. |
+| 108 | Bring back to life | revive; restore to life; resurrect; reintroduce | আবার জীবিত করা; পুনরুজ্জীবিত করা | Scientists are investigating whether extinct species can be **brought back to life**. |
+| 109 | Cutting-edge technology | advanced technology; state-of-the-art methods; latest technology | অত্যাধুনিক প্রযুক্তি | Cloning is a **cutting-edge technology** being explored by genetic scientists. |
+| 110 | Fill a niche | occupy an ecological role; perform a particular function; take a place in an ecosystem | পরিবেশব্যবস্থায় নির্দিষ্ট ভূমিকা পালন করা | The thylacine once **filled a niche** as a predator in Tasmania. |
+| 111 | Threaten the existence of | put at risk; endanger; jeopardise the survival of | অস্তিত্বকে হুমকির মুখে ফেলা | The disease could **threaten the existence of** the Tasmanian devil. |
+| 112 | Burn out | die out; disappear; exhaust itself; cease spreading | নিভে যাওয়া; ছড়িয়ে পড়া বন্ধ হওয়া | The infection might have **burned out** in the region where it first appeared. |
+| 113 | Reverse a process | undo; turn back; restore an earlier condition; reverse a trend | কোনো প্রক্রিয়া উল্টে দেওয়া; আগের অবস্থায় ফেরানো | De-extinction aims to **reverse the process** of species loss. |
+| 114 | A suitable replacement | an appropriate substitute; a viable alternative; a species that can take the place of another | উপযুক্ত বিকল্প বা প্রতিস্থাপন | Researchers hope to create **a suitable replacement** for the extinct pigeon. |
+| 115 | Regenerate | renew; restore; grow again; reproduce | পুনরায় গড়ে ওঠা; নতুন করে বৃদ্ধি পাওয়া | Natural disturbances can help forests **regenerate**. |
+| 116 | Pinpoint | identify precisely; locate exactly; determine accurately | সুনির্দিষ্টভাবে শনাক্ত করা | Scientists are trying to **pinpoint** the genetic traits linked to cold resistance. |
+| 117 | Genetic traits | inherited characteristics; hereditary features; genetic characteristics | বংশগত বৈশিষ্ট্য | Certain **genetic traits** helped mammoths survive in cold climates. |
+| 118 | Expand one's range | extend the area of distribution; spread into new territory; broaden the habitat | বসবাস বা বিস্তারের এলাকা বাড়ানো | The project could help Asian elephants **expand their range** into the tundra. |
+| 119 | Adaptation | adjustment; modification; evolutionary change; feature that aids survival | অভিযোজন; পরিবেশের সঙ্গে মানিয়ে নেওয়ার পরিবর্তন | Thicker hair would be an important **adaptation** to the cold. |
+| 120 | Insulating fat | heat-retaining fat; fat that reduces heat loss; protective body fat | তাপ ধরে রাখতে সাহায্যকারী চর্বি | Mammoths had **insulating fat** that helped them withstand low temperatures. |
+| 121 | Mitigate | reduce; lessen; alleviate; make less severe | প্রশমিত করা; ক্ষতি বা তীব্রতা কমানো | Restoring grassland could help **mitigate** the effects of climate change. |
+| 122 | Genetic rescue | genetic intervention to improve survival; use of genetic variation to strengthen a threatened population | জিনগত বৈচিত্র্য কাজে লাগিয়ে বিপন্ন প্রজাতির টিকে থাকার সম্ভাবনা বাড়ানো | Scientists may use **genetic rescue** to strengthen threatened animal populations. |
+| 123 | In response to | as a reaction to; following; prompted by; in answer to | কোনো কিছুর প্রতিক্রিয়ায় | Babies begin to smile **in response to** certain stimuli. |
+| 124 | Rich resources for | valuable material for; useful evidence for; a wealth of information for | জন্য মূল্যবান উপাদান বা তথ্যের উৎস | Laughter provides **rich resources for** studying human psychology. |
+| 125 | Social communication | interaction between people; exchange of social information; interpersonal communication | সামাজিক যোগাযোগ; মানুষের পারস্পরিক যোগাযোগ | Laughter is thought to be an adaptation for **social communication**. |
+| 126 | Pick up on | notice; detect; become aware of; recognise | লক্ষ্য করা; বুঝতে পারা | The sound engineer **picked up on** different forms of laughter. |
+| 127 | Remarkably consistent | highly similar; very uniform; showing little variation | উল্লেখযোগ্যভাবে সামঞ্জস্যপূর্ণ | The results were **remarkably consistent** across the societies studied. |
+| 128 | Be composed of | consist of; be made up of; comprise | দিয়ে গঠিত হওয়া | Each group was **composed of** two high-status and two low-status students. |
+| 129 | Relative to | compared with; in relation to; in comparison with | তুলনায়; আপেক্ষিকভাবে | High-status students produced more dominant laughs **relative to** low-status students. |
+| 130 | Respite from | relief from; a break from; temporary escape from | থেকে সাময়িক বিরতি বা স্বস্তি | Humour may provide a **respite from** repetitive tasks. |
+| 131 | Tedious | boring; monotonous; tiresome; repetitive | একঘেয়ে; বিরক্তিকর | The students first completed a **tedious** task involving repeated proofreading. |
+| 132 | Facilitate | enable; make easier; assist; promote | সহজতর করা; সহায়তা করা | Humour may **facilitate** the recovery of mental resources. |
+| 133 | Persistence | perseverance; determination; continued effort; not giving up | অধ্যবসায়; চেষ্টা চালিয়ে যাওয়ার মানসিকতা | The experiment measured how long students showed **persistence** on a difficult task. |
+| 134 | Elicit | produce; evoke; bring out; draw a response | কোনো প্রতিক্রিয়া সৃষ্টি করা বা বের করে আনা | The researchers used a comedy clip to **elicit** amusement. |
+| 135 | In a row | consecutively; successively; one after another | একটানা; পরপর | Participants were told that ten correct answers **in a row** would lead to a win. |
+| 136 | Replicate results | repeat findings; reproduce outcomes; obtain the same results again | একই ফলাফল পুনরায় পাওয়া | The researchers conducted a second experiment to **replicate the results**. |
+| 137 | Relieve stress | reduce tension; ease pressure; alleviate stress | মানসিক চাপ কমানো | Humour has been found to **relieve stress** and support social relationships. |
+| 138 | Distract from | divert attention from; draw attention away from; interrupt concentration on | থেকে মনোযোগ সরিয়ে নেওয়া | Some people believe that humour may **distract from** important tasks. |
+| 139 | Accomplishment of a task | completion of a task; achievement of an objective; carrying out an activity | কোনো কাজ সম্পন্ন করা | The traditional view suggests that humour may interfere with the **accomplishment of a task**. |
+| 140 | Energising | invigorating; stimulating; revitalising; giving energy | উদ্দীপনামূলক; শক্তি জোগায় এমন | The researchers concluded that humour can be **energising**, not merely enjoyable. |
 
 ### How to study this sheet
 1. Read the original word or phrase and its paraphrases together.
@@ -107,5 +152,6 @@
 3. Remember that paraphrases are not always interchangeable; grammar and context determine the correct choice.
 4. When solving IELTS Reading, match the idea in the question with the idea in the passage, not just identical words.
 
-**Progress:** Sheet 02 — 001–095 complete  
+**Progress:** Sheet 02 — 001–140 complete  
+**Source completed:** Cambridge IELTS 15 Academic — Test 1 and Test 2, Reading Passages 1–3.  
 **Next:** Add only useful, new paraphrases from future Reading passages; avoid repeating existing entries.
