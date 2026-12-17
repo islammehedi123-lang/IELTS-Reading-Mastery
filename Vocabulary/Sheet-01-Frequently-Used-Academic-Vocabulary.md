@@ -68,7 +68,7 @@
 | 059 | Create | সৃষ্টি করা; তৈরি করা | ক্রিয়েট | The construction of the dam created a large artificial lake. | বাঁধ নির্মাণের ফলে একটি বড় কৃত্রিম হ্রদের সৃষ্টি হয়েছে। |
 | 060 | Data | উপাত্ত; তথ্য | ডেটা | The data were collected from more than five hundred households. | পাঁচ শতাধিক পরিবার থেকে উপাত্ত সংগ্রহ করা হয়েছিল। |
 | 061 | Define | সংজ্ঞায়িত করা; নির্ধারণ করা | ডিফাইন | The report defines sustainable development as a balance between economic and environmental needs. | প্রতিবেদনটি টেকসই উন্নয়নকে অর্থনৈতিক ও পরিবেশগত চাহিদার মধ্যে ভারসাম্য হিসেবে সংজ্ঞায়িত করেছে। |
-| 062 | Detect | শনাক্ত করা; обнаруж করা | ডিটেক্ট | Modern instruments can detect very small changes in atmospheric gases. | আধুনিক যন্ত্রপাতি বায়ুমণ্ডলের গ্যাসে খুব সামান্য পরিবর্তনও শনাক্ত করতে পারে। |
+| 062 | Detect | শনাক্ত করা; খুঁজে বের করা | ডিটেক্ট | Modern instruments can detect very small changes in atmospheric gases. | আধুনিক যন্ত্রপাতি বায়ুমণ্ডলের গ্যাসে খুব সামান্য পরিবর্তনও শনাক্ত করতে পারে। |
 | 063 | Diverse | বৈচিত্র্যময়; বিভিন্ন ধরনের | ডাইভার্স | The region supports a diverse range of plant and animal species. | অঞ্চলটিতে বিভিন্ন ধরনের উদ্ভিদ ও প্রাণীর প্রজাতি টিকে থাকতে পারে। |
 | 064 | Domestic | গৃহস্থালি-সংক্রান্ত; দেশের অভ্যন্তরীণ | ডোমেস্টিক | Domestic energy consumption increased during the winter months. | শীতের মাসগুলোতে গৃহস্থালি পর্যায়ে জ্বালানির ব্যবহার বেড়েছিল। |
 | 065 | Environment | পরিবেশ; পারিপার্শ্বিক অবস্থা | এনভায়রনমেন্ট | Changes in the environment can affect the survival of local species. | পরিবেশের পরিবর্তন স্থানীয় প্রজাতিগুলোর টিকে থাকাকে প্রভাবিত করতে পারে। |
