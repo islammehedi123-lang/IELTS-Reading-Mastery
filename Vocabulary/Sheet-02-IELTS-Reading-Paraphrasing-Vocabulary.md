@@ -56,11 +56,27 @@
 | 049 | Increase in | a rise in; growth in; an upward trend in; an expansion of | কোনো কিছুর বৃদ্ধি | The report records an **increase in** the use of renewable energy over the past decade. |
 | 050 | Decrease in | a fall in; a decline in; a reduction in; a downward trend in | কোনো কিছুর হ্রাস; কমে যাওয়া | Scientists observed a **decrease in** the number of insects following the prolonged drought. |
 
+| 051 | Native to | originate in; be indigenous to; be naturally found in | কোনো নির্দিষ্ট অঞ্চলের আদি বাসিন্দা/স্থানীয় | The nutmeg tree is **native to** Southeast Asia. |
+| 052 | Highly prized | highly valued; greatly appreciated; considered valuable | অত্যন্ত মূল্যবান বলে গণ্য; খুব সমাদৃত | Nutmeg was **highly prized** in medieval European cuisine. |
+| 053 | Exclusive importer | sole importer; only supplier; sole distributor | একমাত্র আমদানিকারক বা সরবরাহকারী | Arab traders were the **exclusive importers** of nutmeg into Europe. |
+| 054 | Reveal the exact location | disclose the precise place; make the source known; identify where something is found | সঠিক অবস্থান প্রকাশ করা | The traders did not **reveal the exact location** of the nutmeg source. |
+| 055 | Exploit resources | make use of resources; take advantage of natural resources; extract resources | প্রাকৃতিক সম্পদ বাণিজ্যিকভাবে কাজে লাগানো/শোষণ করা | The Portuguese reached the islands and began to **exploit their resources**. |
+| 056 | Subcontract distribution | outsource the supply or delivery; assign distribution to another company | পণ্য বিতরণের দায়িত্ব অন্য প্রতিষ্ঠানকে দেওয়া | The Portuguese **subcontracted the distribution** of spices to Dutch traders. |
+| 057 | Be locked out of the market | be excluded from the market; lose access to trade; be prevented from competing | বাজারে প্রবেশ বা ব্যবসা করার সুযোগ হারানো | The Dutch were **locked out of the market** after Portugal came under Spanish rule. |
+| 058 | Hold the cure | be believed to provide a remedy; be considered an effective treatment | রোগের প্রতিকার আছে বলে মনে করা | Doctors believed that nutmeg **held the cure** for the plague. |
+| 059 | Spare no expense | spend whatever is necessary; be willing to pay any price; spare no cost | খরচের কোনো সীমা না রাখা; প্রয়োজনমতো যেকোনো অর্থ ব্যয় করা | Many people were willing to **spare no expense** to obtain nutmeg. |
+| 060 | Short supply | limited availability; shortage; insufficient quantity | সরবরাহের ঘাটতি; অপ্রতুল পরিমাণ | High demand and **short supply** made nutmeg extremely valuable. |
+| 061 | Neutral trading policy | impartial trade policy; policy of not favouring either side | নিরপেক্ষ বাণিজ্যনীতি | The local rulers maintained a **neutral trading policy** towards foreign powers. |
+| 062 | Be unprotected | be vulnerable; lack protection; be exposed to danger | অরক্ষিত থাকা; বিপদের মুখে থাকা | Their neutral policy left the islands **unprotected** from other invaders. |
+| 063 | Uproot trees | pull trees out by their roots; remove trees completely | গাছ শিকড়সহ উপড়ে ফেলা | The Dutch **uprooted** nutmeg trees growing outside the guarded plantations. |
+| 064 | Compromise settlement | negotiated agreement; mutually accepted arrangement; settlement reached through negotiation | আলোচনার মাধ্যমে হওয়া সমঝোতা | The Treaty of Breda was a **compromise settlement** between the Dutch and British. |
+| 065 | Monopoly over trade | exclusive control of a trade; sole control of the market; trading dominance | কোনো পণ্যের বাণিজ্যে একচেটিয়া নিয়ন্ত্রণ | The Dutch gained a **monopoly over the nutmeg trade** for about a century. |
+
 ### How to study this sheet
 1. Read the original word or phrase and its paraphrases together.
 2. Read the example sentence and identify which meaning fits the context.
 3. Remember that paraphrases are not always interchangeable; grammar and context determine the correct choice.
 4. When solving IELTS Reading, match the idea in the question with the idea in the passage, not just identical words.
 
-**Progress:** Sheet 02 — Part 01 (001–025) complete  
-**Next:** 026–050. Continue without repeating entries already included in this sheet.
+**Progress:** Sheet 02 — 001–065 complete  
+**Next:** Add only useful, new paraphrases from future Reading passages; avoid repeating existing entries.
