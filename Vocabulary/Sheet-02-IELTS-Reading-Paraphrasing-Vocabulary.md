@@ -31,6 +31,32 @@
 | 024 | Find | discover; identify; detect; observe; establish | খুঁজে পাওয়া; আবিষ্কার করা; শনাক্ত করা | The team **found** evidence of human activity at the ancient site. |
 | 025 | About | concerning; regarding; related to; in relation to; with regard to | সম্পর্কে; সংক্রান্ত | The report provides information **about** the effects of urban growth on farmland. |
 
+| 026 | Rise | increase; grow; climb; go up; become higher | বৃদ্ধি পাওয়া; উপরে ওঠা | The number of visitors to the national park **rose** steadily over the following decade. |
+| 027 | Fall | decrease; decline; drop; go down; become lower | কমে যাওয়া; হ্রাস পাওয়া | The birth rate **fell** considerably after the introduction of the new policy. |
+| 028 | Reduce | lower; decrease; cut; diminish; bring down | কমানো; হ্রাস করা | The government introduced measures to **reduce** air pollution in major cities. |
+| 029 | Improve | enhance; strengthen; make better; advance; become more effective | উন্নত করা; উন্নতি হওয়া | Regular training can **improve** workers' ability to operate complex machinery. |
+| 030 | Worsen | deteriorate; become worse; aggravate; intensify | অবনতি হওয়া; আরও খারাপ হওয়া | Water quality may **worsen** when untreated waste enters rivers. |
+| 031 | Develop | evolve; grow; progress; expand; emerge | বিকশিত হওয়া; উন্নত হওয়া; গড়ে ওঠা | Many plants have **developed** mechanisms that help them survive in dry environments. |
+| 032 | Take place | occur; happen; be held; be conducted | ঘটা; সংঘটিত হওয়া; অনুষ্ঠিত হওয়া | The annual migration **takes place** when temperatures begin to fall. |
+| 033 | Exist | be present; occur; be found; be in existence | অস্তিত্ব থাকা; বিদ্যমান থাকা | Evidence suggests that several human settlements **existed** near the river. |
+| 034 | Contain | include; hold; comprise; have; consist of | ধারণ করা; অন্তর্ভুক্ত থাকা | The rock samples **contain** minerals formed under intense heat and pressure. |
+| 035 | Include | comprise; incorporate; involve; cover; consist of | অন্তর্ভুক্ত করা; নিয়ে গঠিত হওয়া | The research programme **includes** interviews with residents from rural communities. |
+| 036 | Consist of | be made up of; comprise; be composed of; contain | দিয়ে গঠিত হওয়া | The atmosphere **consists of** several gases, most of which are nitrogen and oxygen. |
+| 037 | Depend on | rely on; be determined by; be influenced by; hinge on | নির্ভর করা; নির্ভরশীল হওয়া | The survival of these animals **depends on** the availability of suitable nesting sites. |
+| 038 | Support | assist; help; sustain; encourage; provide backing for | সহায়তা করা; সমর্থন করা; টিকিয়ে রাখা | The findings **support** the theory that early humans migrated along the coastline. |
+| 039 | Assist | help; aid; facilitate; provide assistance to | সাহায্য করা; সহায়তা করা | Modern imaging techniques **assist** doctors in identifying certain diseases. |
+| 040 | Allow | permit; enable; make it possible for; give permission to | অনুমতি দেওয়া; সুযোগ করে দেওয়া | The new system **allows** researchers to analyse large amounts of data more quickly. |
+| 041 | Prevent | stop; hinder; avert; inhibit; keep from happening | প্রতিরোধ করা; বাধা দেওয়া | Planting trees along riverbanks can **prevent** soil from being washed away. |
+| 042 | Protect | safeguard; defend; preserve; shield; keep safe | রক্ষা করা; সুরক্ষা দেওয়া | Strict laws are needed to **protect** endangered species from illegal hunting. |
+| 043 | Damage | harm; impair; destroy; have a negative effect on | ক্ষতি করা; ক্ষতিগ্রস্ত করা | Excessive fertiliser can **damage** the soil and contaminate nearby water sources. |
+| 044 | Destroy | demolish; eliminate; ruin; wipe out; cause the loss of | ধ্বংস করা; নিশ্চিহ্ন করা | Severe storms can **destroy** the nests of birds that breed along the coast. |
+| 045 | Remove | eliminate; take away; extract; get rid of; clear | সরিয়ে ফেলা; অপসারণ করা | The treatment is designed to **remove** harmful substances from drinking water. |
+| 046 | Replace | substitute; take the place of; be a replacement for; supersede | প্রতিস্থাপন করা; বদলে দেওয়া | In some factories, automated systems have **replaced** tasks previously performed by people. |
+| 047 | Similar to | alike; comparable to; resembling; have much in common with | সদৃশ; মতো; তুলনীয় | The structure of this ancient tool is **similar to** objects discovered at other archaeological sites. |
+| 048 | Different from | unlike; distinct from; dissimilar to; vary from | থেকে ভিন্ন; আলাদা | The climate in the interior is **different from** that of the coastal regions. |
+| 049 | Increase in | a rise in; growth in; an upward trend in; an expansion of | কোনো কিছুর বৃদ্ধি | The report records an **increase in** the use of renewable energy over the past decade. |
+| 050 | Decrease in | a fall in; a decline in; a reduction in; a downward trend in | কোনো কিছুর হ্রাস; কমে যাওয়া | Scientists observed a **decrease in** the number of insects following the prolonged drought. |
+
 ### How to study this sheet
 1. Read the original word or phrase and its paraphrases together.
 2. Read the example sentence and identify which meaning fits the context.
