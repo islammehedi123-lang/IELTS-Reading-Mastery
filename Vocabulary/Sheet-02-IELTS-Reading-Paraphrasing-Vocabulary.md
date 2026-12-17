@@ -55,7 +55,6 @@
 | 048 | Different from | unlike; distinct from; dissimilar to; vary from | থেকে ভিন্ন; আলাদা | The climate in the interior is **different from** that of the coastal regions. |
 | 049 | Increase in | a rise in; growth in; an upward trend in; an expansion of | কোনো কিছুর বৃদ্ধি | The report records an **increase in** the use of renewable energy over the past decade. |
 | 050 | Decrease in | a fall in; a decline in; a reduction in; a downward trend in | কোনো কিছুর হ্রাস; কমে যাওয়া | Scientists observed a **decrease in** the number of insects following the prolonged drought. |
-
 | 051 | Native to | originate in; be indigenous to; be naturally found in | কোনো নির্দিষ্ট অঞ্চলের আদি বাসিন্দা/স্থানীয় | The nutmeg tree is **native to** Southeast Asia. |
 | 052 | Highly prized | highly valued; greatly appreciated; considered valuable | অত্যন্ত মূল্যবান বলে গণ্য; খুব সমাদৃত | Nutmeg was **highly prized** in medieval European cuisine. |
 | 053 | Exclusive importer | sole importer; only supplier; sole distributor | একমাত্র আমদানিকারক বা সরবরাহকারী | Arab traders were the **exclusive importers** of nutmeg into Europe. |
