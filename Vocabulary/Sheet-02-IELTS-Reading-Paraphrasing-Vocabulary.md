@@ -30,7 +30,6 @@
 | 023 | Stop | prevent; halt; cease; put an end to; discontinue | থামানো; বন্ধ করা; প্রতিরোধ করা | New regulations were introduced to **stop** the illegal trade in wild animals. |
 | 024 | Find | discover; identify; detect; observe; establish | খুঁজে পাওয়া; আবিষ্কার করা; শনাক্ত করা | The team **found** evidence of human activity at the ancient site. |
 | 025 | About | concerning; regarding; related to; in relation to; with regard to | সম্পর্কে; সংক্রান্ত | The report provides information **about** the effects of urban growth on farmland. |
-
 | 026 | Rise | increase; grow; climb; go up; become higher | বৃদ্ধি পাওয়া; উপরে ওঠা | The number of visitors to the national park **rose** steadily over the following decade. |
 | 027 | Fall | decrease; decline; drop; go down; become lower | কমে যাওয়া; হ্রাস পাওয়া | The birth rate **fell** considerably after the introduction of the new policy. |
 | 028 | Reduce | lower; decrease; cut; diminish; bring down | কমানো; হ্রাস করা | The government introduced measures to **reduce** air pollution in major cities. |
