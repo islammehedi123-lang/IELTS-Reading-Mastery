@@ -71,11 +71,27 @@
 | 064 | Compromise settlement | negotiated agreement; mutually accepted arrangement; settlement reached through negotiation | আলোচনার মাধ্যমে হওয়া সমঝোতা | The Treaty of Breda was a **compromise settlement** between the Dutch and British. |
 | 065 | Monopoly over trade | exclusive control of a trade; sole control of the market; trading dominance | কোনো পণ্যের বাণিজ্যে একচেটিয়া নিয়ন্ত্রণ | The Dutch gained a **monopoly over the nutmeg trade** for about a century. |
 
+| 066 | Not in use | unused; unoccupied; idle; parked | ব্যবহার না হওয়া; অব্যবহৃত | The passage states that a car spends most of its life **parked**, meaning it is **not in use**. |
+| 067 | Advantage | benefit; positive effect; gain; merit | সুবিধা; উপকারিতা | Driverless vehicles may offer several **advantages** to individual travellers. |
+| 068 | Free time for another purpose | make time available; allow time to be used for something else | অন্য কাজে সময় বের করে দেওয়া | Automation may **free the time** people spend driving for work, socialising or relaxing. |
+| 069 | Travel independently | enjoy greater travel autonomy; have freedom to travel; be less dependent on others | স্বাধীনভাবে যাতায়াত করা | Older or disabled travellers may gain greater **travel autonomy** through automated vehicles. |
+| 070 | Appropriate vehicle | suitable vehicle; one that best meets specific needs; the most fitting option | উপযুক্ত যানবাহন | Consumers may select the **vehicle that best suits their needs** for each journey. |
+| 071 | Overcome problems | conquer challenges; resolve difficulties; address obstacles | সমস্যা কাটিয়ে ওঠা; বাধা দূর করা | The writer suggests that many technical and social challenges could be **conquered** within ten years. |
+| 072 | Have no effect on | make no difference to; leave unchanged; not necessarily reduce | কোনো প্রভাব না ফেলা; অপরিবর্তিত রাখা | Faster vehicle replacement may mean that automation does **not necessarily reduce** vehicle production. |
+| 073 | Human error | mistakes made by people; errors by drivers; mistakes in human operation | মানুষের ভুল; চালকের ভুল | The research links most road collisions to **human error**. |
+| 074 | Car-sharing | shared use of vehicles; use a vehicle jointly; mobility-sharing scheme | একাধিক ব্যক্তির মধ্যে গাড়ি ভাগ করে ব্যবহার | Automated technology could make **car-sharing** more practical in cities. |
+| 075 | Vehicle ownership | owning a car; possession of vehicles; the number of people who own cars | গাড়ির মালিকানা | The study predicts a possible reduction in **vehicle ownership**. |
+| 076 | Annual mileage | yearly distance travelled; distance covered per year | বছরে অতিক্রান্ত দূরত্ব | The average **annual mileage** of each automated vehicle could double. |
+| 077 | Used more intensively | used more frequently; subjected to heavier use; operated more often | আরও বেশি/ঘন ঘন ব্যবহার করা | Each shared vehicle may be **used more intensively**, so it could need replacing sooner. |
+| 078 | Hurdle | obstacle; barrier; difficulty; challenge | বাধা; প্রতিবন্ধকতা; সমস্যা | Technical, legal and social **hurdles** must be overcome before driverless cars become common. |
+| 079 | Liability | legal responsibility; accountability; responsibility for damage | আইনগত দায়; ক্ষতির দায়িত্ব | New regulations must clarify **liability** when no human driver controls the vehicle. |
+| 080 | Flexible in response to change | adaptable; able to adjust; responsive to changing conditions | পরিবর্তনের সঙ্গে খাপ খাইয়ে নিতে সক্ষম | Vehicle manufacturers will need to remain **flexible** as transport technology changes. |
+
 ### How to study this sheet
 1. Read the original word or phrase and its paraphrases together.
 2. Read the example sentence and identify which meaning fits the context.
 3. Remember that paraphrases are not always interchangeable; grammar and context determine the correct choice.
 4. When solving IELTS Reading, match the idea in the question with the idea in the passage, not just identical words.
 
-**Progress:** Sheet 02 — 001–065 complete  
+**Progress:** Sheet 02 — 001–080 complete  
 **Next:** Add only useful, new paraphrases from future Reading passages; avoid repeating existing entries.
