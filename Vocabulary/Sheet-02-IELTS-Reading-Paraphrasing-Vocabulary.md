@@ -87,11 +87,27 @@
 | 079 | Liability | legal responsibility; accountability; responsibility for damage | আইনগত দায়; ক্ষতির দায়িত্ব | New regulations must clarify **liability** when no human driver controls the vehicle. |
 | 080 | Flexible in response to change | adaptable; able to adjust; responsive to changing conditions | পরিবর্তনের সঙ্গে খাপ খাইয়ে নিতে সক্ষম | Vehicle manufacturers will need to remain **flexible** as transport technology changes. |
 
+| 081 | Desire to discover | urge to explore; curiosity; wish to find out | আবিষ্কারের আকাঙ্ক্ষা; জানার কৌতূহল | The passage suggests that the **desire to discover** is a basic part of human nature. |
+| 082 | Share knowledge | communicate findings; pass on information; report discoveries | জ্ঞান ভাগ করে নেওয়া; তথ্য অন্যদের জানানো | Early humans explored new areas and then **shared their knowledge** with others. |
+| 083 | Investigate the unknown | explore unfamiliar places; examine what is not known; look into the unexplored | অজানা বিষয় অনুসন্ধান করা | Our ancestors sent scouts to **investigate the unknown**. |
+| 084 | Spread around the globe | expand across the world; become widespread worldwide; disperse globally | সারা বিশ্বে ছড়িয়ে পড়া | Exploration helped humans **spread around the globe**. |
+| 085 | Enquiring instinct | natural curiosity; inborn desire to ask questions; investigative urge | অনুসন্ধিৎসু স্বভাব; জানার সহজাত আগ্রহ | The writer argues that everyone has an **enquiring instinct**. |
+| 086 | Be suited to | be well-matched to; be naturally inclined towards; be appropriate for | উপযুক্ত হওয়া; কোনো কাজের জন্য মানানসই হওয়া | Some people may be more **suited to** seeking out unfamiliar places. |
+| 087 | Delve into | investigate deeply; examine in detail; explore thoroughly | গভীরভাবে অনুসন্ধান করা | Hardy's writing **delves into** emotions that are common to humanity. |
+| 088 | Confine oneself to | limit oneself to; restrict one's focus to; concentrate only on | নিজেকে কোনো নির্দিষ্ট বিষয়ের মধ্যে সীমাবদ্ধ রাখা | The writer **confined himself to** journeys that involved more than personal discovery. |
+| 089 | Be on the decline | decrease; become less common; diminish | হ্রাস পাওয়া; কমে আসা | Some people wrongly believe that exploration **is on the decline**. |
+| 090 | Name a species | identify and classify a species; give a species a scientific name | কোনো প্রজাতির নাম নির্ধারণ/শনাক্ত করা | Scientists have formally **named** only a small proportion of the planet's species. |
+| 091 | Define | describe the meaning of; explain; characterise | সংজ্ঞায়িত করা; অর্থ ব্যাখ্যা করা | Several modern explorers **define** exploration in different ways. |
+| 092 | Reflect one's interests | represent one's field; be influenced by one's profession; relate to one's own concerns | নিজের আগ্রহ বা পেশাগত ক্ষেত্রের প্রতিফলন ঘটানো | Each explorer's definition tends to **reflect their own interests**. |
+| 093 | Common factor | shared feature; element in common; similarity | সাধারণ বৈশিষ্ট্য; মিল | A **common factor** among the explorers was their clear objective and wish to record findings. |
+| 094 | Set an objective | establish a clear aim; have a definite goal; determine a purpose | লক্ষ্য নির্ধারণ করা | The explorers had **a definite objective** from the beginning of their journeys. |
+| 095 | A fresh interpretation | a new perspective; a different understanding; a novel way of viewing something | নতুন ব্যাখ্যা; নতুন দৃষ্টিভঙ্গি | A **fresh interpretation** of a familiar route can give readers new insights. |
+
 ### How to study this sheet
 1. Read the original word or phrase and its paraphrases together.
 2. Read the example sentence and identify which meaning fits the context.
 3. Remember that paraphrases are not always interchangeable; grammar and context determine the correct choice.
 4. When solving IELTS Reading, match the idea in the question with the idea in the passage, not just identical words.
 
-**Progress:** Sheet 02 — 001–080 complete  
+**Progress:** Sheet 02 — 001–095 complete  
 **Next:** Add only useful, new paraphrases from future Reading passages; avoid repeating existing entries.
